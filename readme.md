@@ -1,6 +1,6 @@
 # Generate 1.0.2
 
-Generate a static website. Developed by Anna Svensson.
+Generate a static website. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
@@ -10,13 +10,13 @@ Generate a static website. Developed by Anna Svensson.
 
 ## How to generate a static website
 
-You can generate a static website at the [command line](https://github.com/annaesvensson/yellow-core). The static generator makes the entire website in advance, instead of waiting for a file to be requested. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php generate`, you can optionally add a folder and a location. This will generate a static website in the `public` folder. Upload the static website to your web server and generate a new one when needed. To clean the static website type: `php yellow.php clean`.
+You can generate a static website at the [command line](https://github.com/annaesvensson/yellow-core#how-to-use-the-command-line). The static generator makes the entire website in advance, instead of waiting for a file to be requested. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php generate`, you can optionally add a folder and a location. This will generate a static website in the `public` folder. Upload the static website to your web server and generate a new one when needed. To clean the static website type: `php yellow.php clean`.
 
 If you don't want that a page is generated, set `Generate: exclude` in the [page settings](https://github.com/annaesvensson/yellow-core#settings-page) at the top of a page.
 
 ## How to generate a static cache
 
-You can generate a static cache at the [command line](https://github.com/annaesvensson/yellow-core). The static cache supports a normal website by generating some files in advance and storing them in the file system. You can also think of it as combining the features of a static website and the features of a normal website. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php generate system/cache`, you can optionally add a location. Generate a new cache when needed. To clean the cache type: `php yellow.php clean system/cache`.
+You can generate a static cache at the [command line](https://github.com/annaesvensson/yellow-core#how-to-use-the-command-line). The static cache supports a normal website by generating some files in advance and storing them in the file system. You can also think of it as combining the features of a static website and the features of a normal website. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php generate system/cache`, you can optionally add a location. Generate a new cache when needed. To clean the cache type: `php yellow.php clean system/cache`.
 
 If you don't want that a page is cached, set `Generate: exclude` in the [page settings](https://github.com/annaesvensson/yellow-core#settings-page) at the top of a page.
 
