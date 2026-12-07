@@ -56,5 +56,3 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 `GenerateStaticDirectory ` = map för statiskt genererade filer  
 `GenerateStaticDefaultFile` = standardfil för statisk webbplats  
 `GenerateStaticErrorFile` = felfil för statisk webbplats  
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).

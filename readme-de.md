@@ -56,5 +56,3 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 `GenerateStaticDirectory ` = Verzeichnis für statisch erzeugte Dateien  
 `GenerateStaticDefaultFile` = Standard-Datei der statischen Webseite  
 `GenerateStaticErrorFile` = Fehler-Datei der statischen Webseite  
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).
