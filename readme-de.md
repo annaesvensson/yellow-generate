@@ -42,7 +42,7 @@ Statischen Zwischenspeicher in der Befehlszeile generieren, unterschiedliche Ort
 
 `php yellow.php generate system/cache /wiki/`  
 `php yellow.php generate system/cache /blog/`  
-`php yellow.php generate system/cache /help/how-to-make-a-small-website`  
+`php yellow.php generate system/cache /feed.xml`  
 
 Statischen Zwischenspeicher in der Befehlszeile löschen:
 

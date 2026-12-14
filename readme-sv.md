@@ -42,7 +42,7 @@ Generera statisk cache på kommandoraden, olika platser:
 
 `php yellow.php generate system/cache /wiki/`  
 `php yellow.php generate system/cache /blog/`  
-`php yellow.php generate system/cache /help/how-to-make-a-small-website`  
+`php yellow.php generate system/cache /feed.xml`  
 
 Rengör statisk cache på kommandoraden:
 

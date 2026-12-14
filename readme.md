@@ -42,7 +42,7 @@ Generating static cache at the command line, different locations:
 
 `php yellow.php generate system/cache /wiki/`  
 `php yellow.php generate system/cache /blog/`  
-`php yellow.php generate system/cache /help/how-to-make-a-small-website`  
+`php yellow.php generate system/cache /feed.xml`  
 
 Cleaning static cache at the command line:
 
